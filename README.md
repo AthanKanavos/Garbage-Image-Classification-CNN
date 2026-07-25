@@ -193,11 +193,25 @@ Results may vary depending on the software environment, preprocessing pipeline, 
 If you use this implementation in your research, please cite the original paper.
 
 ```bibtex
-@inproceedings{kanavos2024garbage,
-  title={Advanced CNN Architectures for Improved Garbage Image Classification: An In-depth Evaluation},
-  author={Kanavos, Athanasios and Papadimitriou, Orestis and Vonitsanos, Gerasimos and Maragoudakis, Manolis and Mylonas, Phivos},
-  year={2024},
-  publisher={IEEE}
+@inproceedings{DBLP:conf/seeda/KanavosPVMM24,
+  author       = {Athanasios Kanavos and
+                  Orestis Papadimitriou and
+                  Gerasimos Vonitsanos and
+                  Manolis Maragoudakis and
+                  Phivos Mylonas},
+  title        = {Advanced {CNN} Architectures for Improved Garbage Image Classification:
+                  An In-depth Evaluation},
+  booktitle    = {9th South-East Europe Design Automation, Computer Engineering, Computer
+                  Networks and Social Media Conference, {SEEDA-CECNSM} 2024, Athens,
+                  Greece, September 20-22, 2024},
+  pages        = {85--90},
+  publisher    = {{IEEE}},
+  year         = {2024},
+  url          = {https://doi.org/10.1109/SEEDA-CECNSM63478.2024.00024},
+  doi          = {10.1109/SEEDA-CECNSM63478.2024.00024},
+  timestamp    = {Tue, 05 Aug 2025 22:41:38 +0200},
+  biburl       = {https://dblp.org/rec/conf/seeda/KanavosPVMM24.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 ```
 
